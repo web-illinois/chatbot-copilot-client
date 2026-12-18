@@ -99,7 +99,7 @@
         generateEndpoint(dataEndpoint);
         generateBotAndUserImages(botImage, userImage);
 
-        const svgButton = node.hasAttribute('data-bot-image') ? `<img src='${node.getAttribute('data-bot-image')}' alt='' style='height: 50px; width: 50px;'>` : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        const svgButton = node.hasAttribute('data-bot-image') ? `<img src='${node.getAttribute('data-bot-image')}' alt='' style='height: 50px; width: 50px; max-width: initial; max-height: initial;'>` : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
     </svg>`;
 
